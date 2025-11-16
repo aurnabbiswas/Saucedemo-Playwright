@@ -2,7 +2,7 @@
 
 This project contains an automated end-to-end test using Playwright with JavaScript on the demo website https://www.saucedemo.com/.
 
-## ✔️ Test Scenario Covered
+## Test Scenario Covered
 
 1. Logs in with valid credentials  
 2. Adds one product to the cart  
@@ -13,7 +13,7 @@ This confirms that the main shopping flow works as expected.
 
 ---
 
-## 🚀 Tech Stack
+## Tech Stack
 
 - Playwright (JavaScript)  
 - Node.js  
@@ -21,20 +21,19 @@ This confirms that the main shopping flow works as expected.
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
+```Saucedemo-Playwright
 Saucedemo-Playwright/
-│
-├── tests/
-│   └── saucedemo.spec.js
-│
-├── playwright.config.js
-├── package.json
-└── .gitignore
-
+-tests/
+  -saucedemo.spec.js
+-playwright.config.js
+-package.json
+-.gitignore
+```
 ---
 
-## 🔧 Installation & Setup
+## Installation & Setup
 
 ### 1. Clone the repository
 git clone https://github.com/<your-username>/Saucedemo-Playwright.git  
@@ -48,7 +47,7 @@ npx playwright install
 
 ---
 
-## ▶️ Running the Test
+## Running the Test
 
 ### Run all tests
 npx playwright test
@@ -61,7 +60,7 @@ npx playwright test tests/saucedemo.spec.js --headed
 
 ---
 
-## 📝 Test Flow Summary
+## Test Flow Summary
 
 - Open the SauceDemo website  
 - Log in with valid username and password  
@@ -74,7 +73,7 @@ npx playwright test tests/saucedemo.spec.js --headed
 
 ---
 
-## 📬 Author
+## Author
 
 Aurnab Biswas  
 Project: Saucedemo-Playwright
